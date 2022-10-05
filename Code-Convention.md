@@ -8,7 +8,7 @@
 <br>
 <hr>
 
-# Git Flow
+# 깃플로우 전략
 ![GitFlow](https://github.com/HH99-NearBy/HH99-NearBy-BE/blob/main/Images/GitFlow.png)
 
 **Git-flow에는 항상 유지되는 메인 브랜치들(master, dev)과 일정 기간 동안만 유지되는 보조 브랜치들(feature,fix)이 존재합니다.<br>**
@@ -17,4 +17,15 @@
 - fix  : 발생한 버그를 수정 하는 브랜치
 - feature : 기능을 개발하는 브랜치
 
+<hr>
+
+# 커밋 메시지 컨벤션
+
+**_인텔리 제이의 Git Commit template Plugin을 사용!_**
+
+- feat : 새로운 기능 추가 ex) feat : 게시판 기능추가
+- fix : 버그 수정 ex) fix : 게시글 미생성 버그수정
+- style : 코드 포맷팅, 세미콜론 누락, 코드 변경이 없는 경우 ex) style : 코드 변경 없음
+- refactor : 코드 리팩토링 ex) refactor : 게시글 생성 리펙토링
+- test : 테스트 코드, 리팩토링 테스트 코드 추가 ex) test : 게시글 생성 테스트 코드 추가
     
