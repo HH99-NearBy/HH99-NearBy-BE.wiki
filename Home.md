@@ -1,5 +1,5 @@
 ### 🏃‍♂ [쓱관 사이트](https://ssggwan.shop)
-<img src="https://github.com/HH99-NearBy/HH99-NearBy-BE/blob/main/Images/ssggwanmain.png" alt="쓱관메인" width="1000"></img><br/>
+<img src="https://github.com/HH99-NearBy/HH99-NearBy-BE/blob/main/Images/ssggwanmain.png" alt="쓱관메인" width="650"></img><br/>
 
 ### 📢프로젝트 소개
 <hr>
