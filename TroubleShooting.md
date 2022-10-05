@@ -1,4 +1,6 @@
-# <details> <summary>QueryDSL 적용</summary> <div markdown="1">  
+# 🖥 Back-End
+
+## <details> <summary>QueryDSL 적용</summary> <div markdown="1">  
 <Br>
 
 ### `문제상황`
@@ -34,7 +36,7 @@ QueryDSL은 코드로 Query를 작성하기 때문에 컴파일 시점에 문법
 
 </div> </details>
 
-# <details> <summary>CI/CD적용</summary> <div markdown="1">  
+## <details> <summary>CI/CD적용</summary> <div markdown="1">  
 <Br>
 
 ### `문제상황`
@@ -71,7 +73,7 @@ Jenkins는 Github Actions보다 유연하지만 서버를 따로 설치해야 �
 
 </div> </details>
 
-# <details> <summary>Sentry 적용</summary> <div markdown="1">  
+## <details> <summary>Sentry 적용</summary> <div markdown="1">  
 <Br>
 
 ### `문제상황`
