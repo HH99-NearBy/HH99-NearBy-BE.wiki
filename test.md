@@ -1,5 +1,5 @@
-# <details> <summary>QueryDSL 적용</summary> <div markdown="1">  
-<Br>
+#QueryDSL 적용
+
 
 ### `문제상황`
 
@@ -32,4 +32,3 @@ QueryDSL은 코드로 Query를 작성하기 때문에 컴파일 시점에 문법
 
 ![QueryDSL 트러블슈팅2](https://user-images.githubusercontent.com/109066785/194148335-bbac413e-dca0-4309-909e-032c7cb406d1.PNG)
 
-</div> </details>
