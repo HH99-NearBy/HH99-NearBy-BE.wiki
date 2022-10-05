@@ -1,15 +1,11 @@
 # 🖥FE
 
 <mark>형광펜</mark>
+
 `볼드`
 
-<span style="color:red">
 
-빨강 글씨
-
-Red Font
-
-</span>
+<span style="color:red">빨강 글씨</span>
 
 ***
 
