@@ -19,10 +19,10 @@
 
 <hr>
 
-# 커밋 메시지 컨벤션
+# 커밋메시지 컨벤션
+![GitFlow](https://github.com/HH99-NearBy/HH99-NearBy-BE/blob/main/Images/GitFlow.png)
 
-**_인텔리 제이의 Git Commit template Plugin을 사용!_**
-
+### **_인텔리 제이의 Git Commit template Plugin을 사용하여 일관되고 깔끔한 커밋메시지 작성!_**
 - feat : 새로운 기능 추가 ex) feat : 게시판 기능추가
 - fix : 버그 수정 ex) fix : 게시글 미생성 버그수정
 - style : 코드 포맷팅, 세미콜론 누락, 코드 변경이 없는 경우 ex) style : 코드 변경 없음
