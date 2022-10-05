@@ -32,7 +32,8 @@ QueryDSL은 코드로 Query를 작성하기 때문에 컴파일 시점에 문법
 
 ***
 
-![QueryDSL 트러블슈팅2](https://user-images.githubusercontent.com/109066785/194148335-bbac413e-dca0-4309-909e-032c7cb406d1.PNG)
+
+<img src="https://user-images.githubusercontent.com/109066785/194148335-bbac413e-dca0-4309-909e-032c7cb406d1.PNG" alt="깃플로우 전략" width="650"></img>
 
 </div> </details>
 
@@ -69,7 +70,8 @@ Jenkins는 Github Actions보다 유연하지만 서버를 따로 설치해야 �
 
 ***
 
-![gitaction](https://user-images.githubusercontent.com/109066785/194140866-c9201729-1732-41af-8a5b-0d446109f567.PNG)
+
+<img src="https://user-images.githubusercontent.com/109066785/194140866-c9201729-1732-41af-8a5b-0d446109f567.PNG" alt="깃플로우 전략" width="650"></img>
 
 </div> </details>
 
@@ -105,7 +107,8 @@ Sentry적용을 결정
 
 ***
 
-![image](https://user-images.githubusercontent.com/109066785/194148882-29a2c21e-6165-4601-9e50-ece5619adb17.png)
+
+<img src="https://user-images.githubusercontent.com/109066785/194148882-29a2c21e-6165-4601-9e50-ece5619adb17.png" alt="깃플로우 전략" width="650"></img>
 
 
 </div> </details>
