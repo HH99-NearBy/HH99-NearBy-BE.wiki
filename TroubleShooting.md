@@ -36,7 +36,8 @@ Jenkins는 Github Actions보다 유연하지만 서버를 따로 설치해야 �
 #### 규모가 크지 않은 이번 프로젝트에서는 Github Action를 사용하기로 결정
 ![image](https://user-images.githubusercontent.com/109066785/194139988-ccd9f2da-a6a0-4b8d-8c6a-f3697ae71873.png)
 
-
+## `적용`
+![gitaction](https://user-images.githubusercontent.com/109066785/194140866-c9201729-1732-41af-8a5b-0d446109f567.PNG)
 
 
 
