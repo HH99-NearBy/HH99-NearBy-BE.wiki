@@ -1,15 +1,3 @@
-# 🖥FE
-
-<mark>형광펜</mark>
-
-`볼드`
-
-
-<span style='color:red'>빨강 글씨</span>
-
-***
-
-
 # 💻BE
 ## <details> <summary>CI/CD적용</summary> <div markdown="1">  
 <Br>
