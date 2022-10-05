@@ -1,1 +1,1 @@
-# [API 명세서 바로가기](https://docs.google.com/spreadsheets/d/19xOpTRAsvlgMVlW9suLVzKvwxeLM8iEIK2s79v3H5-o/edit#gid=644280598)
+#### [https://docs.google.com/spreadsheets/d/19xOpTRAsvlgMVlW9suLVzKvwxeLM8iEIK2s79v3H5-o/edit#gid=644280598](https://docs.google.com/spreadsheets/d/19xOpTRAsvlgMVlW9suLVzKvwxeLM8iEIK2s79v3H5-o/edit#gid=644280598)
